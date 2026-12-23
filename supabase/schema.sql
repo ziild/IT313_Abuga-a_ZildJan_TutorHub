@@ -74,3 +74,23 @@ values
  'Logic, sets, and proofs with step-by-step solutions.'),
 ('Database Systems', 'Ivan Garcia, BSIT 4', 'Programming', 'Sat', '08:00', '10:00', 'ICT Building, Lab 3', 8.4859, 124.6565, 7, '#DC2626',
  'ER diagrams, normalization, and SQL queries for your project.');
+
+
+alter table bookings enable row level security;
+
+create policy "Users read own bookings"
+on bookings for select to authenticated
+using (user_id = auth.uid());
+
+create policy "Users insert own bookings"
+on bookings for insert to authenticated
+with check (user_id = auth.uid());
+
+create policy "Users update own bookings"
+on bookings for update to authenticated
+using (user_id = auth.uid())
+with check (user_id = auth.uid());
+
+create policy "Users delete own bookings"
+on bookings for delete to authenticated
+using (user_id = auth.uid());
