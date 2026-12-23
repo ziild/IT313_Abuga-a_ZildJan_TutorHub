@@ -11,13 +11,20 @@ function friendlyAuthError(message: string): string {
 
 export async function signIn(email: string, password: string): Promise<void> {
   const { error } = await supabase.auth.signInWithPassword({ email, password });
-  if (error) throw new Error(friendlyAuthError(error.message));
+  if (error) {
+    console.log('SIGN IN ERROR:', error.message);
+    throw new Error(friendlyAuthError(error.message));
+  }
 }
 
 export async function signUp(email: string, password: string): Promise<void> {
   const { error } = await supabase.auth.signUp({ email, password });
-  if (error) throw new Error(friendlyAuthError(error.message));
+  if (error) {
+    console.log('SIGN UP ERROR:', error.message);
+    throw new Error(friendlyAuthError(error.message));
+  }
 }
+
 
 export async function signOut(): Promise<void> {
   const { error } = await supabase.auth.signOut();

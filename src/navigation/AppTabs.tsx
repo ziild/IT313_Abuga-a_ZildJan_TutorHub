@@ -28,7 +28,7 @@ export function AppTabs() {
         },
       })}
     >
-      <Tab.Screen name="Sessions" component={SessionsScreen} options={{ title: 'TutorHub' }} />
+      <Tab.Screen name="Sessions" component={SessionsScreen} options={{ title: 'TutorHub', tabBarLabel: 'Sessions' }} />
       <Tab.Screen
         name="MyBookings"
         component={MyBookingsScreen}

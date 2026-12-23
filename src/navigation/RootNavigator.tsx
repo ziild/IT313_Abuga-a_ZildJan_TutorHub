@@ -30,7 +30,8 @@ export function RootNavigator() {
           }}
         >
           <Stack.Screen name="Tabs" component={AppTabs} options={{ headerShown: false }} />
-          <Stack.Screen name="SessionDetails" component={SessionDetailsScreen} />
+          <Stack.Screen name="SessionDetails" component={SessionDetailsScreen}
+          options={{ headerBackTitle: 'Sessions' }} />
           <Stack.Screen
             name="BookSession"
             component={BookSessionScreen}

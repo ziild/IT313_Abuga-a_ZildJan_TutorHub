@@ -1,3 +1,4 @@
+/// <reference types="jest" />
 import React from 'react';
 import { fireEvent, render } from '@testing-library/react-native';
 import { SessionCard } from '@/components/SessionCard';
@@ -20,24 +21,24 @@ const sample: TutorSession = {
 };
 
 describe('SessionCard', () => {
-  it('renders subject, initial, and calls onPress with session id', () => {
+  it('renders subject, initial, and calls onPress with session id', async () => {
     const onPress = jest.fn();
-    const { getByText } = render(
+    const { getByText } = await render(
       <SessionCard session={sample} booked={false} onPress={onPress} />
     );
 
     expect(getByText('D')).toBeTruthy();
-    fireEvent.press(getByText('Data Structures'));
+    await fireEvent.press(getByText('Data Structures'));
     expect(onPress).toHaveBeenCalledWith(1);
   });
 
-  it('shows Booked badge when booked and Conflict badge when conflicting', () => {
-    const { getByText, rerender } = render(
+  it('shows Booked badge when booked and Conflict badge when conflicting', async () => {
+    const { getByText, rerender } = await render(
       <SessionCard session={sample} booked onPress={jest.fn()} />
     );
     expect(getByText('Booked')).toBeTruthy();
 
-    rerender(<SessionCard session={sample} booked={false} conflict onPress={jest.fn()} />);
+    await rerender(<SessionCard session={sample} booked={false} conflict onPress={jest.fn()} />);
     expect(getByText('Conflict')).toBeTruthy();
   });
 });

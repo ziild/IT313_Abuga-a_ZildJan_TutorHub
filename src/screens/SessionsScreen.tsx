@@ -155,8 +155,8 @@ const styles = StyleSheet.create({
   },
   input: { flex: 1, paddingVertical: 10, fontSize: 15, color: '#0F172A' },
   clearText: { color: '#1A1751', fontWeight: '700', fontSize: 13 },
-  chipsScroll: { flexGrow: 0 },
-  chips: { paddingHorizontal: 14, paddingBottom: 10 },
+  chipsScroll: { flexGrow: 0, flexShrink: 0, minHeight: 46 },
+  chips: { paddingHorizontal: 14, paddingBottom: 10, alignItems: 'center' },
   list: { paddingHorizontal: 14, paddingBottom: 24, flexGrow: 1 },
   count: { fontSize: 13, color: '#64748B', marginBottom: 10 },
 });

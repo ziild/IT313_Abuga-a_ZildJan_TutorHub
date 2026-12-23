@@ -12,7 +12,7 @@ export default function App() {
     <ErrorBoundary>
       <QueryClientProvider client={queryClient}>
         <AuthProvider>
-          <StatusBar barStyle="light-content" backgroundColor="#1A1751" />
+          <StatusBar barStyle="light-content" />
           <RootNavigator />
         </AuthProvider>
       </QueryClientProvider>

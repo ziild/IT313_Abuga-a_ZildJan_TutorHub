@@ -1,3 +1,4 @@
+/// <reference types="jest" />
 import React from 'react';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { render, waitFor } from '@testing-library/react-native';
@@ -55,14 +56,14 @@ describe('SessionsScreen', () => {
       },
     ]);
 
-    const { getByText } = renderScreen();
+    const { getByText } = await renderScreen();
     await waitFor(() => expect(getByText('Data Structures')).toBeTruthy());
   });
 
   it('shows error state and Retry button when fetching fails', async () => {
     mockedSessions.mockRejectedValue(new Error('Network offline'));
 
-    const { getByText } = renderScreen();
+    const { getByText } = await renderScreen();
     await waitFor(() => {
       expect(getByText('Network offline')).toBeTruthy();
       expect(getByText('Retry')).toBeTruthy();

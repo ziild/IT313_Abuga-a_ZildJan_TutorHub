@@ -1,3 +1,4 @@
+/// <reference types="jest" />
 import type { TutorSession } from '@/types/tutoring';
 import { distanceM } from '@/utils/distance';
 import { filterSessions } from '@/utils/filterSessions';
