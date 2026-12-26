@@ -1,0 +1,27 @@
+b9bf684 | 2026-12-22 12:44:49 +0800 | Initial commit
+1847a6b | 2026-12-22 13:23:35 +0800 | chore: initialize Expo TypeScript project
+4d482b4 | 2026-12-22 13:48:51 +0800 | feat: add strict TS config, @ alias, and tutoring types
+2b81fdf | 2026-12-22 21:40:18 +0800 | feat: add pure filterSessions helper and time formatter
+521959d | 2026-12-22 22:20:37 +0800 | feat: build presentational SessionCard with Platform shadow
+c7a6854 | 2026-12-22 23:07:41 +0800 | feat: add reusable FilterChip, FormField, and PrimaryButton
+5367fe3 | 2026-12-22 23:44:33 +0800 | feat: configure typed React Navigation stack, tabs, and modal
+8b08119 | 2026-12-23 00:03:04 +0800 | feat: add persisted Zustand filter store with selectors
+046a1c3 | 2026-12-23 00:24:15 +0800 | refactor: keep App.tsx thin with providers and RootNavigator
+230c856 | 2026-12-23 07:28:43 +0800 | feat: configure Supabase client with AsyncStorage and env example
+1986156 | 2026-12-23 07:47:24 +0800 | feat: add sessions API service talking to Supabase
+f5d94d0 | 2026-12-23 08:06:55 +0800 | feat: add Supabase sessions and bookings schema with starter data
+01cc3a4 | 2026-12-23 08:43:39 +0800 | feat: add TanStack Query useSessions hook with staleTime
+56766db | 2026-12-23 09:26:24 +0800 | feat: add StatusView, SplashScreen, and persisted profile store
+22d3085 | 2026-12-23 10:08:01 +0800 | feat: add Supabase auth service, guarded AuthContext, and auth screens
+d4f64e7 | 2026-12-23 15:51:40 +0800 | feat: add bookings RLS policies, bookings service, and mutations
+564199e | 2026-12-23 16:22:36 +0800 | feat: build SessionsScreen FlatList with search, chips, and refresh
+0fa60cc | 2026-12-23 16:54:09 +0800 | feat: add modal BookSession form with ID and topic validation
+3a58860 | 2026-12-23 17:24:54 +0800 | feat: add haversine distanceM and device photo/location/reminder helpers
+edab7b9 | 2026-12-23 18:15:15 +0800 | feat: wire room check-in, reminders, and cancel booking in SessionDetails
+8a5cb2d | 2026-12-23 18:34:38 +0800 | feat: build ProfileScreen with photo picker, permission states, and logout
+da42fc7 | 2026-12-24 02:33:32 +0800 | feat: implement pure hasConflict schedule overlap checker
+7621345 | 2026-12-24 03:09:25 +0800 | feat: group My Bookings by weekday order in SectionList
+233beb7 | 2026-12-24 03:32:58 +0800 | feat: add ErrorBoundary fallback with Try again recovery
+d3c3ab8 | 2026-12-24 03:57:37 +0800 | test: add 12 unit, component, mocked-screen tests and CI workflow
+00bf07f | 2026-12-24 04:38:28 +0800 | chore: configure TutorHub identity, custom icons, permissions, and EAS
+68fd404 | 2026-12-24 05:24:35 +0800 | chore: add .env.example template, add screenshots, and add README
