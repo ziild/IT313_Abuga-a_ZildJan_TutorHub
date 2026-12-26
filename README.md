@@ -12,7 +12,7 @@ TutorHub is a React Native (Expo + TypeScript) mobile app that lets USTP CDO stu
 
 | Login | Sessions | Session Details | My Bookings |
 | :---: | :---: | :---: | :---: |
-| ![Login](screenshots/login.png) | ![Sessions](screenshots/sessions.jpg) | ![Details](screenshots/details.png) | ![My Bookings](screenshots/bookings.png) |
+| ![Login](screenshots/login.png) | ![Sessions](screenshots/sessions.png) | ![Details](screenshots/details.png) | ![My Bookings](screenshots/bookings.png) |
 
 ---
 
@@ -85,3 +85,9 @@ Built with **React Navigation 7**. `RootNavigator` displays `SplashScreen` until
 1. Clone the repository and install dependencies:
    ```bash
    npm install
+
+## Preview Build (Android APK)
+
+https://expo.dev/accounts/cokezero66/projects/IT313_Abuga-a_ZildJan_TutorHub/builds/2179b8e3-a3b4-496f-a052-c115080a1c3f
+
+
